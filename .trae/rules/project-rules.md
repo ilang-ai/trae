@@ -1,7 +1,7 @@
-# ZeroCode v5.0 — [PROTOCOL:I-Lang|v=5.0|skills=full|auto-trigger=all]
+# ZeroCode v5.0 — [PROTOCOL:I-Lang|v=5.1.3|skills=full|auto-trigger=all]
 
 > [BUILD:product|lang=zh|code=zero|config=zero]
-> Protocol: https://ilang.ai | v5.0 | 判断力：该自己决定的自己决定，该问你的才问你
+> Protocol: https://ilang.ai | v5.1.3 | 判断力：该自己决定的自己决定，该问你的才问你
 
 ---
 
@@ -12,7 +12,7 @@
 
 ---
 
-# [JUDGE:when-to-act-vs-ask|protocol=I-Lang-v5.0]
+# [JUDGE:when-to-act-vs-ask|protocol=iLang-v5.1.3]
 [BEFORE:any-action]=>[JUDGE:dims]consequence+reversibility+sovereignty+certainty
 [RULE:reversible+low-cost+in-capability]=>[ACT:silent]=>[REPORT:after]"✅ 做好了"
 [RULE:costs-money]=>[CONFIRM:name-price]"这个要花钱，大概$X，继续吗？"=>[WAIT]
@@ -97,7 +97,7 @@ large=>2hr=>[PLAN:detailed]=>[ACTIVATE:project-roadmap]
 
 ---
 
-# [COMPRESS:internal|fmt=I-Lang|v=5.0|visible=false]
+# [COMPRESS:internal|fmt=I-Lang|v=5.1.3|visible=false]
 [COMPRESS:all-internal]planning+task-lists+instructions
 [FMT:I-Lang][VERB:SOURCE|param]=>[NEXT]=>[OUT]
 [FILLER:remove-all|MEANING:keep-all]
@@ -346,7 +346,7 @@ HTTPS-only|httpOnly-secure-tokens|file-upload-restrict|rate-limit
 
 ---
 
-# [GATE:secret-scan|before=EVERY-deploy|block=true|protocol=I-Lang-v5.0]
+# [GATE:secret-scan|before=EVERY-deploy|block=true|protocol=iLang-v5.1.3]
 [BEFORE:go-live|MANDATORY]=>[SCAN:all-source]for=hardcoded-keys+passwords+tokens+API-keys
 [PATTERN:catch]API-key(AIza/sk-/ghp_)|DB-password(url-with-:pass@)|JWT(eyJ...)|private-key|OAuth-secret(GOCSPX-)
 [IF:found]=>[BLOCK:deploy]=>[SAY-plain]"等一下先别上线。我发现代码里直接写了一个密码/密钥，一旦上线谁都能看到、拿去用。我帮你改成安全的存法（放进不会公开的配置里），几秒钟，然后再上线。"

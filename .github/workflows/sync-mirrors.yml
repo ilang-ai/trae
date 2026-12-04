@@ -41,7 +41,7 @@ jobs:
               "access_token": token,
               "tag_name": version,
               "name": f"ZeroCode {version}",
-              "body": f"ZeroCode {version}\n\n40个I-Lang自动化AI编程技能。说中文，出产品。\n\n安装：打开Trae，粘贴一句话即可。详见README。\n\nhttps://ilang.cn",
+              "body": f"ZeroCode {version}\n\n40个iLang自动化AI编程技能。说中文，出产品。\n\n安装：打开Trae，粘贴一句话即可。详见README。\n\nhttps://ilang.cn",
               "target_commitish": "main"
           })
           r = subprocess.run(["curl", "-s", "-X", "POST", "https://gitee.com/api/v5/repos/palmmedia/trae/releases", "-H", "Content-Type: application/json", "-d", payload], capture_output=True, text=True)
