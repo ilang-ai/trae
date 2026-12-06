@@ -134,7 +134,7 @@ ZeroCode：25分钟
 
 MIT · 免费 · 永久
 
-iLang Research · iLang Inc. · © 2026
+iLang Inc. · © 2026
 
 ---
 

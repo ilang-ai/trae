@@ -9,10 +9,8 @@ abstract: >-
   the Trae chat box, with no configuration files to edit by hand.
 type: software
 authors:
-  - given-names: "Long Quan"
-    family-names: "Zhu"
-    orcid: "https://orcid.org/0009-0004-4540-8082"
-    affiliation: "iLang Inc."
+  - name: "iLang Inc."
+    website: "https://ilang.ai"
 repository-code: "https://github.com/ilang-ai/trae"
 url: "https://github.com/ilang-ai/trae"
 license: MIT
